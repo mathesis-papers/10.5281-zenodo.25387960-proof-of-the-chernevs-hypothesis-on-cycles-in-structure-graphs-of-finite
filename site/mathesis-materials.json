@@ -1,0 +1,14 @@
+{
+  "doi": "10.5281/zenodo.25387961",
+  "reading": {
+    "en": "https://papers.trureturing.org/10.5281-zenodo.25387960-proof-of-the-chernevs-hypothesis-on-cycles-in-structure-graphs-of-finite/en/",
+    "zh": "https://papers.trureturing.org/10.5281-zenodo.25387960-proof-of-the-chernevs-hypothesis-on-cycles-in-structure-graphs-of-finite/zh/"
+  },
+  "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25387960-proof-of-the-chernevs-hypothesis-on-cycles-in-structure-graphs-of-finite",
+  "schema": "mathesis.materials.v1",
+  "site_url": "https://papers.trureturing.org/10.5281-zenodo.25387960-proof-of-the-chernevs-hypothesis-on-cycles-in-structure-graphs-of-finite/",
+  "slides": [],
+  "version": 2,
+  "visualizations": [],
+  "work": "chernev-chernev-extension-field-cycles"
+}

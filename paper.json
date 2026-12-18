@@ -1,0 +1,69 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 82275,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "c6600758fa043a87c244ecc16d671160e3a86122cf3fb22ea9f20a6305b1d0b7",
+      "sha256": "c6600758fa043a87c244ecc16d671160e3a86122cf3fb22ea9f20a6305b1d0b7"
+    },
+    "source": {
+      "bytes": 10009,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "93125dab9f21c08b62e4c7d02ddef5f71940ea4be3063840fc7b587cb664aa1e",
+      "sha256": "93125dab9f21c08b62e4c7d02ddef5f71940ea4be3063840fc7b587cb664aa1e"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "We prove the Chernevs’ Hypothesis 6.1 (arXiv:2611.07521v1, §6, p. 8) by lifting cycles of the quadratic map (studied in characteristic two by Wadsanthat and Panraksa) and constructing an explicit eight-cycle. Every proper finite extension of a prime field except F₄ has a nontrivial directed structure-graph cycle. In characteristic two, if the degree n has an odd divisor greater than one, we obtain a cycle of length divisible by 2n and count the cycles of each length meeting the line a=1. The degree-17 Ducci data of Calkin, Stevens and Thomas also give a counterexample to the subsequent equal-period assertion of Wadsanthat and Panraksa.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": "10.5281/zenodo.25387960",
+    "current_version": 2,
+    "doi": "10.5281/zenodo.25387961",
+    "kind": "note",
+    "lean_source": {
+      "revision": "3b3823c2baa0c0fc0d80640e5192ee2b8214fddf",
+      "url": "https://github.com/the-omega-institute/trureturing/blob/3b3823c2baa0c0fc0d80640e5192ee2b8214fddf/D5/S3/FiniteGroups/StructureGraphs/ChernevExtensionFieldCycles.lean"
+    },
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 82275,
+      "sha256": "c6600758fa043a87c244ecc16d671160e3a86122cf3fb22ea9f20a6305b1d0b7",
+      "url": "/api/v1/collected-papers/chernev-chernev-extension-field-cycles/files/pdf?version=2"
+    },
+    "previous_version": null,
+    "publication": "public",
+    "published_on": "2026-12-17T18:28:46.038216728Z",
+    "record": "chernev-chernev-extension-field-cycles",
+    "repository_name": "10.5281-zenodo.25387960-proof-of-the-chernevs-hypothesis-on-cycles-in-structure-graphs-of-finite",
+    "source": {
+      "bytes": 10009,
+      "sha256": "93125dab9f21c08b62e4c7d02ddef5f71940ea4be3063840fc7b587cb664aa1e",
+      "url": "/api/v1/collected-papers/chernev-chernev-extension-field-cycles/files/source?version=2"
+    },
+    "title": "Proof of the Chernevs’ hypothesis on cycles in structure graphs of finite extension fields",
+    "versions": [
+      {
+        "changelog": null,
+        "previous_version": null,
+        "published_on": "2026-12-17T18:28:46.038216728Z",
+        "revision": "2",
+        "version": 2,
+        "version_label": null
+      }
+    ],
+    "work": "chernev-chernev-extension-field-cycles"
+  }
+}

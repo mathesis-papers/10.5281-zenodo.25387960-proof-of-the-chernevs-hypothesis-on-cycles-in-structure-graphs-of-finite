@@ -1,0 +1,321 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\IfFileExists{xurl.sty}{\usepackage{xurl}}{}
+\hypersetup{pdftitle={Proof of the Chernevs' hypothesis on cycles in structure graphs of finite extension fields},pdfauthor={Haobo Ma, Wenlin Zhang},pdfsubject={Finite fields and structure graphs. CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\title{Proof of the Chernevs' hypothesis on cycles in\\
+structure graphs of finite extension fields}
+\author{Haobo Ma\textsuperscript{1}\qquad Wenlin Zhang\textsuperscript{2}\\[4pt]
+\small\textsuperscript{1}ChronoAI Pte Ltd, Singapore\\
+\small\textsuperscript{2}National University of Singapore; ChronoAI Pte Ltd, Singapore}
+\date{17 December 2026}
+\newcommand{\F}{\mathbb F}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We prove the Chernevs' Hypothesis~6.1 (arXiv:2611.07521v1, \S6, p.~8)
+by lifting cycles of the quadratic map (studied in characteristic two by
+Wadsanthat and Panraksa) and constructing an explicit eight-cycle.
+Every proper finite extension of a prime field except $\F_4$ has a
+nontrivial directed structure-graph cycle. In characteristic two, if the degree $n$ has an
+odd divisor greater than one, we obtain a cycle of length divisible by $2n$
+and count the cycles of each length meeting the line $a=1$. The degree-$17$
+Ducci data of Calkin, Stevens and Thomas also give a counterexample to the
+subsequent equal-period assertion of Wadsanthat and Panraksa.
+\end{abstract}
+
+\section{Cycles from a quadratic map}
+
+For a finite associative ring $R$ with identity, the structure graph has
+vertex set $R^2$ and one edge from each pair to its successor
+$\Phi(a,b)=(a+b,ab)$ \cite[Definition~3.1]{cc}. Which finite extension
+fields have a cycle other than a loop? We prove that among proper extensions
+of prime fields the sole exception is $\F_4$. Here a cycle has distinct
+vertices and includes the edge back to its initial vertex.
+
+\begin{theorem}\label{main}
+Let $p$ be prime and $n>1$. The structure graph of $K=\F_{p^n}$ contains
+a directed cycle of length greater than one if and only if $p^n\ne4$.
+\end{theorem}
+
+The Chernevs prove the cases $p=3,7$ in Statement~6.3 of \cite{cc}.
+For other odd primes their Statement~6.2 uses the prime-field Hypothesis~5.5.
+In characteristic two they give computations for selected degrees through
+$13$ \cite[\S6 and Table~1]{cc}. Earlier, Wadsanthat and Panraksa
+\cite[Corollary~3.2]{wp} determined exactly when $x\mapsto x^2+x$
+has a nonzero periodic point. The key to treating all these extensions
+directly is that the identity in their Lemma~5.1 works even in characteristic
+two. Put $g(x)=x-x^2$. Then
+\begin{equation}\label{lift}
+ (-1,x)\ \longmapsto\ (x-1,-x)\ \longmapsto\ (-1,g(x)).
+\end{equation}
+If $x\ne0$ has least period $r$ under $g$, its orbit avoids the fixed point
+$0$. Thus the first coordinate in \eqref{lift} equals $-1$ at every even
+step and at no odd step. The first return of $(-1,x)$ occurs at step $2r$,
+so this cycle has length exactly $2r$.
+In particular, \cite[Corollary~3.2]{wp} already supplies such a point
+in characteristic two whenever $n$ is not a power of two. The explicit
+cycle below replaces the order-$16$ computation in \cite[Table~1]{cc}
+by a direct algebraic construction.
+
+\paragraph{An odd factor of the degree.}
+Write $n=dm$ with $d$ a power of two and $m$ odd. Suppose $m>1$.
+Over $E=\F_{p^d}\subset K$ the degree of $K$ is $m$. For any $x\in K$,
+the element $x$ satisfies $X^2-X+g(x)=0$ over $E(g(x))$.
+The degree $[E(x):E(g(x))]$ is at most two and divides $m$ by the
+tower law. Thus $E(x)=E(g(x))$. Choose an element $x$ generating
+$K$ over $E$, for instance a generator of $K^\times$. Its entire $g$-orbit
+consists of generators over $E$. Since this is a finite set avoiding zero,
+the orbit reaches a nonzero periodic point. In fact the lifted cycle
+has a second coordinate generating $K$ over $E$ at every even step.
+
+\paragraph{Even degree in odd characteristic.}
+For odd $p$ and even $n$, $4$ divides $p^n-1$. The cyclic group $K^\times$
+has an element $i$ of order four, and $i^2=-1$ since $-1$ is the unique
+element of order two. As in \cite[Theorem~5.3]{cc}, $g$ exchanges $1+i$
+and $1-i$. They are distinct and nonzero, giving a four-cycle.
+
+\paragraph{An eight-cycle in characteristic two.}
+It remains to treat $p=2$ and $n$ a power of two. Now $g=1+F$ as a linear
+operator, where $F(x)=x^2$. Thus $g^n=1+F^n=0$ by repeated squaring.
+We must leave the line in \eqref{lift} to find a nontrivial cycle.
+
+If $4\mid n$, work in the subfield $\F_{16}$. Choose $t$ satisfying
+$t^4=t+1$. Such an element exists since $Q=X^4+X+1$ divides
+$X^{16}-X=Q^4+Q$, which splits over $\F_{16}$. The Frobenius orbit of
+$t$ has length four since $t^{16}=t$ and $t^4\ne t$. Set $v=(t,t^2+t^3)$.
+Reducing products by $t^4=t+1$ gives
+\[
+ v\ \longmapsto\ (t+t^2+t^3,1+t+t^3)\
+ \longmapsto\ (1+t^2,t^3).
+\]
+Squaring the last pair coordinatewise gives $(1+t^4,t^6)=v$.
+Hence $\Phi^2(v)=F^{-1}(v)$, where $F$ acts on both coordinates.
+As $\Phi$ commutes with $F$, the period under $\Phi^2$ is four.
+The period under $\Phi$ divides eight and cannot divide four, so it
+is eight. All these edges persist in $K$ by the subfield inclusion.
+
+\paragraph{The exception.}
+In $\F_4$, any zero coordinate leads to a loop, and equal coordinates
+give a zero sum. For distinct nonzero coordinates there are two cases.
+The two nonidentity elements of $\F_4^\times$ have sum and product one,
+so together they map to $(1,1)$. A pair consisting of $1$ and $b\ne0,1$
+in either order maps to $(1+b,b)$, the preceding case.
+This proves Theorem~\ref{main} and explains the absence of longer cycles in Figure~1 of \cite{cc}.
+
+\section{The remaining prime-field question}
+
+\begin{corollary}\label{rings}
+The Chernevs' ring classification (Hypothesis~4.2) is equivalent to
+their Hypothesis~5.5 that the structure graph of $\F_p$ has more than
+$p$ weak components for every prime $p\notin\{2,3,7\}$.
+\end{corollary}
+
+\begin{proof}
+Each vertex eventually reaches one cycle. The eventual cycle is constant
+across every edge, hence on each weak component. The loops are exactly
+$(a,0)$, so a ring $R$ has exactly $|R|$ components precisely when all
+cycles are loops. The classification predicts this for exactly the finite
+direct sums of $\F_2,\F_3,\F_7,\F_4$. We allow the empty sum if the zero ring is included. Restriction to prime fields
+implies Hypothesis~5.5, since a field has no nontrivial product decomposition.
+
+Conversely, follow \cite[\S7]{cc}. A nonzero nilpotent ideal contains
+a nonzero $e$ with $e^2=0$ by taking its last nonzero power. Then
+\eqref{lift} gives a two-cycle at $(-1,e)$. This handles nonzero Jacobson
+radical by \cite[Statement~2.4]{cc}. Otherwise $R$ is a direct sum of
+matrix rings over finite fields \cite[Theorem~2.5]{cc}. A matrix factor
+of size at least two has the square-zero matrix unit $E_{12}$.
+
+A cycle in one factor extends by zeros in the others, and a tuple whose
+coordinates all reach loops reaches a loop. Thus Theorem~\ref{main} and
+Hypothesis~5.5 leave precisely the four listed fields. For the small
+primes we give the finite check of \cite[Table~1]{cc}. Start with
+$S_0=\{(a,0):a\in\F_p\}$ and form
+$S_{j+1}=\{(a,b)\in\F_p^2:(a+b,ab)\in S_j\}$. Thus $S_j$ contains
+exactly the pairs reaching a loop by step $j$. Counting the complements
+from $j=0$ gives
+\[
+\begin{array}{c|l}
+p & p^2-|S_j|\\ \hline
+2 & 2,1,0\\
+3 & 6,4,2,1,0\\
+7 & 42,36,30,25,21,17,12,7,0 .
+\end{array}
+\]
+All pairs therefore reach loops in each of these fields.
+\end{proof}
+
+Theorem~\ref{main} gives the conclusion of Statement~6.2 of \cite{cc}
+unconditionally for $n>1$. By \cite[Theorems 5.3 and 5.4]{cc}, the
+remaining prime-field question concerns $p\equiv7\pmod{12}$ with $p>7$.
+An earlier conjecture of Mans, Sha, Shparlinski and Sutantyo
+\cite[Conjecture~2.4, p.~7]{mans} would also imply Hypothesis~5.5:
+for odd $p$, the substitution $t=1/2-x$ conjugates $g$ to
+$t\mapsto t^2+1/4$. Their conjecture excludes a single fixed-point
+component for this quadratic over $\F_p$ when $p>7$. The sole fixed
+point of $g$ is zero, so \eqref{lift} then gives a nontrivial cycle.
+
+\section{Long cycles in characteristic two}
+
+For $n=dm$ as above, consider the cycles meeting the line
+$a=1$ in $K^2$, where $K=\F_{2^n}$. In a normal basis, squaring cyclically shifts the
+coordinates, so $g=1+F$ is the binary Ducci map \cite[\S1]{lt}.
+The following argument transfers the classical divisibility of its maximum
+period by $n$ \cite[Theorem~3, p.~304]{ehr}\cite[\S1, Theorem B and the even-degree reduction]{bs}
+to the question on cycle lengths in \cite[\S9]{cc}.
+The periodic-point count also follows from the nilpotent subfield and
+direct-sum decomposition in \cite[Theorem~1.1, Eq.~(1.2)]{wp}.
+
+\begin{proposition}\label{period}
+Put $H=(X^n-1)/(X+1)^d$ in $\F_2[X]$. Exactly $2^{n-d}-1$ points
+$(1,x)$ lie on nontrivial cycles. The longest cycle meeting this line
+has length $2r$ when $m>1$, where $r$ is the multiplicative order of
+$1+X$ modulo $H$. In particular $n\mid r$. When $m=1$, the line meets
+only the loop $(1,0)$ among periodic orbits.
+\end{proposition}
+\begin{proof}
+The minimal polynomial of $F$ is $X^n-1$. Indeed $F^n=1$, and a
+nonzero polynomial of degree $j<n$ annihilating $F$ would give a nonzero
+polynomial $\sum_{i=0}^j c_i Z^{2^i}$ vanishing on all $2^n$ elements.
+As the minimal polynomial has full degree, the cyclic vector theorem
+identifies $K$ with $\F_2[X]/(X^n-1)$, with $F$ acting by $X$.
+Equivalently, in rational canonical form the largest invariant factor
+already accounts for the entire dimension.
+
+Since $X^m-1$ is square-free and $X^n-1=(X^m-1)^d$, the Chinese
+remainder theorem splits this module into factors modulo $(X+1)^d$
+and $H$. Multiplication by $1+X$ is nilpotent on the first and invertible
+on the second. Thus periodic points are exactly $(0,u)$ in these coordinates,
+with $2^{n-d}$ choices. For $m=1$ the only choice is zero. Otherwise all
+periods divide $r$, and $u=1$ attains $r$.
+Conversely, a return of $(1,x)$ under $\Phi$ gives an even return by
+doubling the time, so \eqref{lift} forces $x$ to be periodic under $g$.
+Discarding zero and using the exact doubling in \eqref{lift} proves both
+the count and the length. It remains to prove the divisibility when $m>1$.
+
+The polynomial $H=(1+X+\cdots+X^{m-1})^d$ is reciprocal and $X$ is a
+unit modulo $H$. Inverting $X$ therefore preserves the congruence
+$(1+X)^r\equiv1\pmod H$. Multiplying the resulting congruence by $X^r$
+gives $X^r\equiv(1+X)^r\equiv1\pmod H$.
+A primitive $m$th root of unity has multiplicity $d$ in $H$, so $m\mid r$.
+Writing $r=2^s b$ with $b$ odd gives $X^r-1=(X^b-1)^{2^s}$ with
+$X^b-1$ square-free. Hence $2^s\ge d$, proving $dm\mid r$.
+\end{proof}
+
+\begin{corollary}\label{count}
+For any $n\ge1$ and $k\ge1$, the number of nontrivial cycles of length
+$2k$ meeting $a=1$ in $\F_{2^n}^2$ is
+\[
+ \frac{1}{k}\sum_{j\mid k}\mu(k/j)
+ \left(2^{\deg\gcd(H,(1+X)^j-1)}-1\right),
+\]
+where $\mu$ is the M\"obius function. In particular it is zero for all
+$k$ when $n$ is a power of two.
+If $m=2^s-1>1$, the longest cycle meeting this line has length exactly $2n$.
+For odd $n>1$, all nontrivial cycles meeting this line have equal length
+if and only if the orders of $1+X$ modulo the irreducible factors of $H$
+are equal.
+\end{corollary}
+\begin{proof}
+In the periodic factor $\F_2[X]/H$, the kernel of multiplication by
+$A=(1+X)^j-1$ has $2^{\deg D}$ elements, where $D=\gcd(H,A)$.
+Indeed, $H\mid Au$ is equivalent to $H/D\mid u$. The kernel is
+therefore the set of residues of multiples of $H/D$, parametrized by
+residues modulo $D$. Excluding zero counts the nonzero points fixed by
+$g^j$. M\"obius inversion counts those of least period $k$, and each
+lifted cycle contains exactly $k$ points on $a=1$ by \eqref{lift}.
+
+If $m=2^s-1>1$, every root $\zeta$ of
+$1+X+\cdots+X^{m-1}$ lies in $\F_{2^s}^\times\setminus\{1\}$.
+Thus $(1+\zeta)^m=1$. These roots are simple, so the polynomial divides
+$(1+X)^m-1$. Raising to the $d$th power yields $(1+X)^n=1$ modulo $H$.
+By Proposition~\ref{period}, $r=n$. This also transfers the corresponding
+Ducci period formula \cite[Theorem~B(2)]{bs} to the structure graph.
+
+For odd $n$, $H$ is square-free. Each nonzero coordinate in the
+Chinese remainder decomposition modulo its irreducible factors has
+period equal to the order of $1+X$ in that factor's field. The period
+of a tuple is the least common multiple of the periods of its nonzero
+coordinates. Vectors supported in one factor realize each order,
+which proves the equal-length criterion after doubling. This uses the
+minimal-polynomial order description of Ducci cycles in
+\cite[Theorem~2.1 and \S3]{cst}.
+\end{proof}
+
+\paragraph{A correction to the prime-degree criterion.}
+Wadsanthat and Panraksa \cite[Theorem~1.2, p.~36]{wp} assert that the
+nonzero cycles of $g$ have equal length precisely for odd prime degrees.
+Calkin, Stevens and Thomas \cite[\S3, p.~57]{cst} already give Ducci
+cycles of periods $85$ and $255$ at $n=17$. The normal-basis correspondence
+transfers this counterexample to $g$. For completeness, write
+$H=1+X+\cdots+X^{16}$. Direct polynomial division over $\F_2$ gives
+\[
+\begin{array}{c|rrrr}
+j & 15 & 51 & 85 & 255\\ \hline
+\deg\gcd(H,(1+X)^j-1) & 0 & 0 & 8 & 16
+\end{array}
+\]
+The degree-eight gcd at $85$ is $X^8+X^7+X^6+X^4+X^2+X+1$.
+All nonzero periods divide $255$. The maximal proper divisors are
+$15,51,85$. Hence exactly $255$ nonzero points have period $85$, and
+the other $65280$ have period $255$. There are three cycles of length
+$170$ and $256$ cycles of length $510$ meeting $a=1$.
+Corollary~\ref{count} supplies a criterion valid for all odd degrees $n>1$.
+
+\paragraph{Formal scope.}
+The Lean theorem \href{https://github.com/the-omega-institute/trureturing/blob/3b3823c2baa0c0fc0d80640e5192ee2b8214fddf/D5/S3/FiniteGroups/StructureGraphs/ChernevExtensionFieldCycles.lean#L229}{\texttt{Trureturing.StructureGraphCycles.result}}
+proves cycle existence in
+Theorem~\ref{main} for $n>1$ and $p^n\ne4$. The converse, the exact
+relative-degree preservation and period claims, Corollary~\ref{rings},
+Proposition~\ref{period} and Corollary~\ref{count} have the written proofs
+above. The accompanying \texttt{check.py} verifies the small-field counts
+and the eight-cycle, and checks the entire distribution of nontrivial cycles
+meeting $a=1$ over $\F_{2^n}$ for $2\le n\le12$ and for $n=17$.
+
+\begin{thebibliography}{9}
+\small
+\bibitem{bs} F.~Breuer and I.~E. Shparlinski,
+\emph{Lower bounds for periods of Ducci sequences},
+Bull. Aust. Math. Soc. \textbf{102} (2020), 31--38.
+\href{https://doi.org/10.1017/S0004972719001187}{doi:10.1017/S0004972719001187}.
+\href{https://arxiv.org/abs/1909.04462v1}{arXiv:1909.04462v1}.
+\bibitem{cc} A.~M. Chernev and N.~A. Chernev,
+\emph{On the Connected Components of Structure Graphs of Associative Rings},
+\href{https://arxiv.org/abs/2611.07521v1}{arXiv:2611.07521v1} (2026).
+\bibitem{lt} M.~L. Lewis and S.~M. Tefft,
+\emph{The Maximum Length for Ducci Sequences on $\mathbb Z_m^n$ when $n$ is Even},
+\href{https://arxiv.org/abs/2410.18204v1}{arXiv:2410.18204v1} (2024).
+\bibitem{ehr} A.~Ehrlich, \emph{Periods in Ducci's $n$-number game of differences},
+Fibonacci Quart. \textbf{28} (1990), 302--305.
+\href{https://www.fq.math.ca/Scanned/28-4/ehrlich.pdf}{Full text}.
+\bibitem{mans} B.~Mans, M.~Sha, I.~E.~Shparlinski and D.~Sutantyo,
+\emph{On functional graphs of quadratic polynomials},
+\href{https://arxiv.org/abs/1706.04734v1}{arXiv:1706.04734v1} (2017).
+\bibitem{wp} A.~Wadsanthat and C.~Panraksa,
+\emph{Distribution of cycle lengths of a quadratic map over finite fields of characteristic 2},
+Fibonacci Quart. \textbf{57} (2019), 35--44.
+\href{https://www.fq.math.ca/Papers/57-1/wadsanthat12092018.pdf}{Full text}.
+\bibitem{cst} N.~J.~Calkin, J.~G.~Stevens and D.~M.~Thomas,
+\emph{A characterization for the length of cycles of the $n$-number Ducci game},
+Fibonacci Quart. \textbf{43} (2005), 53--59.
+\href{https://www.fq.math.ca/Papers1/43-1/paper43-1-7.pdf}{Full text}.
+\end{thebibliography}
+\smallskip
+\noindent\small Copyright \copyright\ 2026 Haobo Ma and Wenlin Zhang.\\
+\href{https://creativecommons.org/licenses/by/4.0/}{Creative Commons Attribution 4.0 International (CC BY 4.0).}
+\end{document}

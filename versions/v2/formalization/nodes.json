@@ -1,0 +1,160 @@
+{
+  "nodes": [
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s1",
+      "contributor": null,
+      "identity": "collected:chernev-chernev-extension-field-cycles:2:s1",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "3b3823c2baa0c0fc0d80640e5192ee2b8214fddf",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/3b3823c2baa0c0fc0d80640e5192ee2b8214fddf/D5/S3/FiniteGroups/StructureGraphs/ChernevExtensionFieldCycles.lean"
+      },
+      "lineage": "collected:chernev-chernev-extension-field-cycles:s1",
+      "macros": {
+        "\\F": "\\mathbb F"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "chernev-chernev-extension-field-cycles",
+      "scope": "in_scope",
+      "statement": "Let $p$ be prime and $n>1$. The structure graph of $K=\\F_{p^n}$ contains\na directed cycle of length greater than one if and only if $p^n\\ne4$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Proof of the Chernevs’ hypothesis on cycles in structure graphs of finite extension fields",
+      "toolchain": null,
+      "version": 2,
+      "work": "chernev-chernev-extension-field-cycles"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s2",
+      "contributor": null,
+      "identity": "collected:chernev-chernev-extension-field-cycles:2:s2",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "3b3823c2baa0c0fc0d80640e5192ee2b8214fddf",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/3b3823c2baa0c0fc0d80640e5192ee2b8214fddf/D5/S3/FiniteGroups/StructureGraphs/ChernevExtensionFieldCycles.lean"
+      },
+      "lineage": "collected:chernev-chernev-extension-field-cycles:s2",
+      "macros": {
+        "\\F": "\\mathbb F"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "chernev-chernev-extension-field-cycles",
+      "scope": "in_scope",
+      "statement": "The Chernevs' ring classification (Hypothesis~4.2) is equivalent to\ntheir Hypothesis~5.5 that the structure graph of $\\F_p$ has more than\n$p$ weak components for every prime $p\\notin\\{2,3,7\\}$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Proof of the Chernevs’ hypothesis on cycles in structure graphs of finite extension fields",
+      "toolchain": null,
+      "version": 2,
+      "work": "chernev-chernev-extension-field-cycles"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s3",
+      "contributor": null,
+      "identity": "collected:chernev-chernev-extension-field-cycles:2:s3",
+      "kind": "paper",
+      "label": "Proposition",
+      "lean_source": {
+        "revision": "3b3823c2baa0c0fc0d80640e5192ee2b8214fddf",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/3b3823c2baa0c0fc0d80640e5192ee2b8214fddf/D5/S3/FiniteGroups/StructureGraphs/ChernevExtensionFieldCycles.lean"
+      },
+      "lineage": "collected:chernev-chernev-extension-field-cycles:s3",
+      "macros": {
+        "\\F": "\\mathbb F"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "chernev-chernev-extension-field-cycles",
+      "scope": "in_scope",
+      "statement": "Put $H=(X^n-1)/(X+1)^d$ in $\\F_2[X]$. Exactly $2^{n-d}-1$ points\n$(1,x)$ lie on nontrivial cycles. The longest cycle meeting this line\nhas length $2r$ when $m>1$, where $r$ is the multiplicative order of\n$1+X$ modulo $H$. In particular $n\\mid r$. When $m=1$, the line meets\nonly the loop $(1,0)$ among periodic orbits.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Proof of the Chernevs’ hypothesis on cycles in structure graphs of finite extension fields",
+      "toolchain": null,
+      "version": 2,
+      "work": "chernev-chernev-extension-field-cycles"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s4",
+      "contributor": null,
+      "identity": "collected:chernev-chernev-extension-field-cycles:2:s4",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "3b3823c2baa0c0fc0d80640e5192ee2b8214fddf",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/3b3823c2baa0c0fc0d80640e5192ee2b8214fddf/D5/S3/FiniteGroups/StructureGraphs/ChernevExtensionFieldCycles.lean"
+      },
+      "lineage": "collected:chernev-chernev-extension-field-cycles:s4",
+      "macros": {
+        "\\F": "\\mathbb F"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "chernev-chernev-extension-field-cycles",
+      "scope": "in_scope",
+      "statement": "For any $n\\ge1$ and $k\\ge1$, the number of nontrivial cycles of length\n$2k$ meeting $a=1$ in $\\F_{2^n}^2$ is\n\\[\n \\frac{1}{k}\\sum_{j\\mid k}\\mu(k/j)\n \\left(2^{\\deg\\gcd(H,(1+X)^j-1)}-1\\right),\n\\]\nwhere $\\mu$ is the M\\\"obius function. In particular it is zero for all\n$k$ when $n$ is a power of two.\nIf $m=2^s-1>1$, the longest cycle meeting this line has length exactly $2n$.\nFor odd $n>1$, all nontrivial cycles meeting this line have equal length\nif and only if the orders of $1+X$ modulo the irreducible factors of $H$\nare equal.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Proof of the Chernevs’ hypothesis on cycles in structure graphs of finite extension fields",
+      "toolchain": null,
+      "version": 2,
+      "work": "chernev-chernev-extension-field-cycles"
+    }
+  ]
+}
