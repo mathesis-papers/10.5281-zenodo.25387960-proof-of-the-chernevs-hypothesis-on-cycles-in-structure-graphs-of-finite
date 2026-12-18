@@ -1,0 +1,48 @@
+{
+  "app_actor": 5732095,
+  "bootstrap_sha256": "12e1f95c83126b414fba80f0bcff11145f2d23c54b9fdd45ad2196863f8c54f8",
+  "branch": "main",
+  "repository": "mathesis-papers/10.5281-zenodo.25387960-proof-of-the-chernevs-hypothesis-on-cycles-in-structure-graphs-of-finite",
+  "ruleset": {
+    "bypass_actors": [
+      {
+        "actor_id": 5732095,
+        "actor_type": "Integration",
+        "bypass_mode": "always"
+      },
+      {
+        "actor_id": 5,
+        "actor_type": "RepositoryRole",
+        "bypass_mode": "always"
+      }
+    ],
+    "conditions": {
+      "ref_name": {
+        "exclude": [],
+        "include": [
+          "~DEFAULT_BRANCH"
+        ]
+      }
+    },
+    "enforcement": "active",
+    "name": "Mathesis paper proof",
+    "rules": [
+      {
+        "parameters": {
+          "do_not_enforce_on_create": false,
+          "required_status_checks": [
+            {
+              "context": "Mathesis paper proof",
+              "integration_id": 15368
+            }
+          ],
+          "strict_required_status_checks_policy": true
+        },
+        "type": "required_status_checks"
+      }
+    ],
+    "target": "branch"
+  },
+  "schema": "mathesis.paper-harness-protection.v1",
+  "state": "create_attempted"
+}
